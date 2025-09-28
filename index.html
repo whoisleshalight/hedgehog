@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="keywords" content="hedgehog, HEDGEHOG, payment service solution, платежный сервис, онлайн платежи, платежные системы, финтех, mass payments, cascade payments, API интеграция, защита от мошенничества, forex платежи, игровые платежи">
+		<!-- //======================================================================================================================================================== -->
+		<meta name="description" content="Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="HEDGEHOG - Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:title" content="HEDGEHOG - Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:url" content="https://hedge-hog.io/">
+		<meta property="og:site_name" content="HEDGEHOG">
+		<meta property="og:updated_time" content="2025-09-14T10:07:27+00:00">
+		<meta property="og:image" content="./assets/img/seo/seo.jpg">
+		<meta property="og:image:secure_url" content="./assets/img/seo/seo.jpg">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta property="og:image:alt" content="HEDGEHOG">
+		<meta property="og:image:type" content="image/jpeg">
+		<meta property="article:published_time" content="2025-09-24T09:55:52+00:00">
+		<meta property="article:modified_time" content="2025-09-24T10:07:27+00:00">
+		<link rel="icon" href="./assets/img/seo/favicon-150x150.png" sizes="32x32">
+		<link rel="icon" href="./assets/img/seo/favicon-300x300.png" sizes="192x192">
+		<link rel="apple-touch-icon" href="./assets/img/seo/favicon-300x300.png">
+		<meta name="msapplication-TileImage" content="./assets/img/seo/favicon-300x300.png">
+		<!-- //======================================================================================================================================================== -->
+		<style>
+			body {
+ 			background-color: #543EFA;
+
+ 		}
+
+ 		.loader {
+ 			position: fixed;
+ 			top: 0;
+ 			left: 0;
+ 			width: 100vw;
+ 			height: 100vh;
+ 			display: flex;
+ 			flex-direction: column;
+ 			z-index: 100;
+ 			background-color: #F580F7;
+ 			transition: all 0.6s ease-in-out 0s;
+ 		}
+
+ 		.loader__wrapper {
+ 			position: fixed;
+ 			top: 0;
+ 			left: 0;
+ 			width: 100vw;
+ 			height: 100vh;
+ 			display: flex;
+ 			flex-direction: column;
+ 			align-items: center;
+ 			justify-content: flex-end;
+ 			background-color: #543EFA;
+ 			transition: all 1.5s ease-in 0s;
+ 			overflow: hidden;
+ 			padding-bottom: 40px;
+ 		}
+
+ 		@media (max-width: toEm(575.98)) {
+ 			.loader__wrapper {
+ 				padding-bottom: 100px;
+ 			}
+ 		}
+
+ 		.loader__prc {
+ 			font-size: 24px;
+ 			font-weight: 600;
+ 			color: rgb(255, 255, 255);
+ 			z-index: 2;
+ 		}
+
+ 		@media (max-width: toEm(575.98)) {
+ 			.loader__prc {
+ 				font-size: 26px;
+ 			}
+ 		}
+
+ 		[data-fls-loaded] .loader,
+ 		[data-fls-loaded] .loader__wrapper {
+ 			/* transform: translateY(-100vh); */
+ 			opacity: 0;
+ 			visibility: hidden;
+ 			pointer-events: none;
+ 		}
+
+
+
+
+ 		.loading-text span:nth-child(1) {
+ 			animation: blur-text 1.5s 0s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(2) {
+ 			animation: blur-text 1.5s 0.2s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(3) {
+ 			animation: blur-text 1.5s 0.4s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(4) {
+ 			animation: blur-text 1.5s 0.6s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(5) {
+ 			animation: blur-text 1.5s 0.8s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(6) {
+ 			animation: blur-text 1.5s 1s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(7) {
+ 			animation: blur-text 1.5s 1.2s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(8) {
+ 			animation: blur-text 1.5s 1.4s infinite linear alternate;
+ 		}
+
+ 		@keyframes blur-text {
+ 			0% {
+ 				filter: blur(0px);
+ 			}
+
+ 			100% {
+ 				filter: blur(4px);
+ 			}
+ 		}
+		</style>
+		<title>Home Page</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1759067832253"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/app.min.js">
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1759067832253">
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1759067832253">
+	</head>
+	<!-- _light -->
+	<body>
+		<div class="loader">
+			<div class="loader__wrapper">
+				<div class="loader__prc">
+					<div class="loading-text">
+						<span class="loading-text-words">L</span>
+						<span class="loading-text-words">O</span>
+						<span class="loading-text-words">A</span>
+						<span class="loading-text-words">D</span>
+						<span class="loading-text-words">I</span>
+						<span class="loading-text-words">N</span>
+						<span class="loading-text-words">G</span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="" class="header">
+				<div class="header__container">
+					<div class="header__logo">
+						<a href="#" data-fls-scrollto-header="" data-fls-scrollto="#main">
+							<img src="./assets/img/logo.svg" alt="Logo image">
+							<!-- <img src="@img/logo-blue.svg" alt="Logo image"> -->
+						</a>
+					</div>
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="" class="menu__link" data-fls-scrollto-header="" data-fls-scrollto-top="0" data-fls-scrollto="#solution" data-i18n="t-01">Solutions</a>
+								</li>
+								<li class="menu__item">
+									<a href="" class="menu__link" data-fls-scrollto-header="" data-fls-scrollto-top="0" data-fls-scrollto="#advantages" data-i18n="t-02">Advantages</a>
+								</li>
+								<li class="menu__item">
+									<a href="" class="menu__link" data-fls-scrollto-header="" data-fls-scrollto-top="0" data-fls-scrollto="#geography" data-i18n="t-03">Geography</a>
+								</li>
+								<li class="menu__item">
+									<a href="" class="menu__link" data-fls-scrollto-header="" data-fls-scrollto-top="0" data-fls-scrollto="#about" data-i18n="t-04">About Us</a>
+								</li>
+								<li class="menu__item">
+									<a href="" class="menu__link" data-fls-scrollto-header="" data-fls-scrollto-top="0" data-fls-scrollto="#contacts" data-i18n="t-05">Contacts</a>
+								</li>
+							</ul>
+							<div class="menu__bg-text">HEDGEHOG</div>
+						</nav>
+					</div>
+					<div class="header__actions actions-header" data-fls-dynamic=".menu__body, 1023.98,1">
+						<div class="lang">
+							<button type="button" class="lang-btn">
+								<div class="lang-btn__wrapper">
+									<p>En</p>
+									<svg width="16" height="10" viewbox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M13.8965 0.83334L15.0215 1.9203L7.52148 9.16667L0.0214837 1.9203L1.14648 0.833341L7.52148 6.96688L13.8965 0.83334Z" fill="#543EFA"></path>
+									</svg>
+								</div>
+							</button>
+							<ul>
+								<li>
+									<button type="button" id="enButton" class="lang-btn-main" data-lang="En">ENGLISH</button>
+								</li>
+								<li>
+									<button type="button" id="ruButton" class="lang-btn-main" data-lang="Ru">RUSSIAN</button>
+								</li>
+							</ul>
+						</div>
+						<div class="actions-header__box">
+							<a href="#" class="btn-rose" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#contacts">
+								<span data-i18n="t-06">CONTACT US</span>
+							</a>
+							<a href="https://cabinet.hedge-hog.io" class="btn-green" data-i18n="t-07">LOG IN</a>
+						</div>
+					</div>
+					<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+						<span></span>
+					</button>
+				</div>
+			</header>
+			<main class="page page--home">
+				<!-- <include src="@components/custom/customloader/customloader.html"></include> -->
+				<section id="main" class="main">
+					<div class="main__container">
+						<img class="main-image" src="./assets/img/geo-bg.svg" alt="Image">
+						<div class="main__body">
+							<div class="main__info info-main">
+								<div class="info-main__01">
+									<svg width="133" height="133" viewbox="0 0 133 133" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<g clip-path="url(#clip0_3047_2631)">
+											<path d="M27.5 27.8878C48.9753 6.41266 83.7941 6.41255 105.269 27.8878C126.744 49.3631 126.744 84.1819 105.269 105.657C83.7941 127.132 48.9753 127.132 27.5 105.657C6.0247 84.1818 6.0247 49.3631 27.5 27.8878Z" fill="#F580F7" stroke="#FEDDFF" stroke-width="8"></path>
+											<path fill-rule="evenodd" clip-rule="evenodd" d="M113.156 19.6994C138.958 45.5014 138.958 87.3346 113.156 113.137C87.3537 138.938 45.5205 138.938 19.7185 113.137C-6.0834 87.3346 -6.0834 45.5014 19.7185 19.6994C45.5205 -6.10252 87.3537 -6.10252 113.156 19.6994ZM107.803 107.784C130.649 84.938 130.649 47.8979 107.803 25.0522C84.9572 2.20655 47.917 2.20655 25.0713 25.0522C2.22567 47.8979 2.22567 84.938 25.0713 107.784C47.917 130.629 84.9572 130.629 107.803 107.784Z" fill="#543EFA"></path>
+											<path d="M70.8137 84.2466L75.4128 101.411L88.122 66.1985L70.8137 84.2466Z" fill="#FEDDFF"></path>
+											<path d="M57.0164 32.7547L87.0475 62.1882L69.7391 80.2364L45.5678 73.3026" fill="#FEDDFF"></path>
+											<path d="M57.0164 32.7547L63.8076 58.0996L45.5678 73.3026M46.6424 77.3129L70.8137 84.2466L75.4128 101.411" fill="#FEDDFF"></path>
+											<path d="M63.8076 58.0996L69.7391 80.2364L87.0475 62.1882" fill="#FEDDFF"></path>
+											<path d="M45.5678 73.3026L63.8076 58.0996L69.7391 80.2364" fill="#FEDDFF"></path>
+										</g>
+										<defs>
+											<clipPath id="clip0_3047_2631">
+												<rect width="133" height="133" fill="white"></rect>
+											</clipPath>
+										</defs>
+									</svg>
+									<p data-i18n="t-85">
+										<span>Payment</span>
+										Service
+									</p>
+								</div>
+								<div class="info-main__02">
+									<p data-i18n="t-84">Solution to the</p>
+									<svg width="133" height="133" viewbox="0 0 133 133" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M66.0698 11.5703C96.1693 11.5703 120.57 35.9708 120.57 66.0703C120.57 96.1698 96.1693 120.57 66.0698 120.57C35.9703 120.57 11.5698 96.1698 11.5698 66.0703C11.5698 35.9708 35.9703 11.5703 66.0698 11.5703Z" fill="#FFC412" stroke="#FFE8A1" stroke-width="8"></path>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M132.14 66.07C132.14 102.559 102.559 132.14 66.07 132.14C29.5805 132.14 0 102.559 0 66.07C0 29.5805 29.5805 0 66.07 0C102.559 0 132.14 29.5805 132.14 66.07ZM66.07 124.57C98.3787 124.57 124.57 98.3787 124.57 66.07C124.57 33.7613 98.3787 7.57 66.07 7.57C33.7613 7.57 7.57 33.7613 7.57 66.07C7.57 98.3787 33.7613 124.57 66.07 124.57Z" fill="#543EFA"></path>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M64.7463 41.1235L70.0073 42.3919L71.2858 37.0893L81.8078 39.6262L80.5294 44.9288L85.339 46.0884L91.6545 56.5086L88.6778 68.8553L84.847 71.2185L87.18 75.0678L84.2032 87.4144L73.8329 93.8118L69.0233 92.6522L67.7449 97.9548L57.2228 95.418L58.5013 90.1154L53.2403 88.847L51.9618 94.1496L41.4398 91.6127L42.7182 86.3101L37.4572 85.0417L40.0141 74.4365L45.2751 75.7049L51.6674 49.1919L46.4064 47.9234L48.9633 37.3182L54.2243 38.5867L55.5027 33.284L66.0248 35.8209L64.7463 41.1235ZM55.7972 78.2417L72.0316 82.1558L74.7403 80.4849L75.5989 76.9236L73.9493 74.2019L57.7148 70.2878L55.7972 78.2417ZM60.2717 59.6826L62.1894 51.7287L78.4239 55.6428L80.0734 58.3646L79.2148 61.9258L76.5062 63.5967L60.2717 59.6826Z" fill="#CA9313"></path>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M132.14 66.07C132.14 102.559 102.559 132.14 66.07 132.14C29.5805 132.14 0 102.559 0 66.07C0 29.5805 29.5805 0 66.07 0C102.559 0 132.14 29.5805 132.14 66.07ZM66.07 124.57C98.3787 124.57 124.57 98.3787 124.57 66.07C124.57 33.7613 98.3787 7.57 66.07 7.57C33.7613 7.57 7.57 33.7613 7.57 66.07C7.57 98.3787 33.7613 124.57 66.07 124.57Z" fill="#543EFA"></path>
+										<path fill-rule="evenodd" clip-rule="evenodd" d="M64.7463 41.1235L70.0073 42.3919L71.2858 37.0893L81.8078 39.6262L80.5294 44.9288L85.339 46.0884L91.6545 56.5086L88.6778 68.8553L84.847 71.2185L87.18 75.0678L84.2032 87.4144L73.8329 93.8118L69.0233 92.6522L67.7449 97.9548L57.2228 95.418L58.5013 90.1154L53.2403 88.847L51.9618 94.1496L41.4398 91.6127L42.7182 86.3101L37.4572 85.0417L40.0141 74.4365L45.2751 75.7049L51.6674 49.1919L46.4064 47.9234L48.9633 37.3182L54.2243 38.5867L55.5027 33.284L66.0248 35.8209L64.7463 41.1235ZM55.7972 78.2417L72.0316 82.1558L74.7403 80.4849L75.5989 76.9236L73.9493 74.2019L57.7148 70.2878L55.7972 78.2417ZM60.2717 59.6826L62.1894 51.7287L78.4239 55.6428L80.0734 58.3646L79.2148 61.9258L76.5062 63.5967L60.2717 59.6826Z" fill="#FFE8A1"></path>
+									</svg>
+								</div>
+								<div class="info-main__03" data-i18n="t-83">most complicated</div>
+								<div class="info-main__04">
+									<p data-i18n="t-82">payment tasks</p>
+									<a data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#solution" href="#" class="info-main__link">
+										<span data-i18n="t-81">READ MORE</span>
+									</a>
+								</div>
+								<ul class="info-main__list list-info-main">
+									<li>
+										<span class="list-info-main__value">+10k</span>
+										<span class="list-info-main__key" data-i18n="t-79">Users</span>
+									</li>
+									<li>
+										<span class="list-info-main__value">6</span>
+										<span class="list-info-main__key" data-i18n="t-80">Year experience</span>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="main__bottom">
+							<span>H</span>
+							<span>E</span>
+							<span>D</span>
+							<span>G</span>
+							<span>E</span>
+							<span>H</span>
+							<span>O</span>
+							<span>G</span>
+						</div>
+					</div>
+				</section>
+				<section id="solution" class="solution" data-fls-watcher="navigator">
+					<div class="solution__container">
+						<h2 class="solution__title" data-i18n="t-66" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">SOLUTIONS WE OFFER</h2>
+						<div class="solution__body">
+							<div class="solution__left left-solution">
+								<div class="left-solution__block-text text-block-01">
+									<h2 class="left-solution__title" data-i18n="t-67" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Betting
+										<br>
+										and gambling
+									</h2>
+									<div class="left-solution__info">
+										<p data-i18n="t-68" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+											We were the first to create a unique payment system able to adapt to various currencies
+								worldwide.
+								Not only this approach improves traffic conversion, but also maximizes the return on the
+								advertising money.
+										</p>
+										<p data-i18n="t-69" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Our payment solutions are resilient even to external impact.</p>
+									</div>
+								</div>
+								<div class="left-solution__picture-block picture-block-01">
+									<div class="left-solution__image">
+										<img src="./assets/img/solution/01.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									</div>
+									<div class="left-solution__image-text _blue" data-i18n="t-70" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Forex</div>
+								</div>
+								<div class="left-solution__block-text text-block-02">
+									<h2 class="left-solution__title" data-i18n="t-71" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Online Gaming</h2>
+									<div class="left-solution__info">
+										<p data-i18n="t-72" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+											The gaming industry is developing in leaps and bounds, attracting a younger audience for whom
+								​​speed, flexibility, and reliability are important.
+										</p>
+										<p data-i18n="t-73" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+											Our innovative cascade of payments guarantees uninterrupted transactions, while a mass payout
+								feature allows gamers to get instant access to funds on their cards.
+										</p>
+									</div>
+								</div>
+							</div>
+							<div class="solution__right right-solution">
+								<div data-fls-dynamic=".left-solution, 767.98, 1" class="left-solution__picture-block picture-block-02">
+									<div class="left-solution__image">
+										<img src="./assets/img/solution/02.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									</div>
+									<div class="left-solution__image-text" data-i18n="t-74" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Betting
+										<span>and gam</span>
+									</div>
+								</div>
+								<div data-fls-dynamic=".left-solution, 767.98, 2" class="left-solution__block-text text-block-03">
+									<h2 class="left-solution__title" data-i18n="t-75" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Forex Market</h2>
+									<div class="left-solution__info">
+										<p data-i18n="t-76" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+											We conduct international processing of major currencies such as USD and EUR, secured by a
+								patented fraud protection system designed by our IT team.
+										</p>
+										<p data-i18n="t-77" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+											Not only it secures efficient transactions, but also guarantees a high degree of protection from
+								fraud.
+										</p>
+									</div>
+								</div>
+								<div class="left-solution__picture-block picture-block-03">
+									<div class="left-solution__image">
+										<img src="./assets/img/solution/03.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									</div>
+									<div class="left-solution__image-text" data-i18n="t-78" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Online
+										<span>games</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section id="advantages" class="advantages" data-fls-watcher="navigator">
+					<div class="advantages__container">
+						<h2 class="advantages__title" data-i18n="t-53" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Key benefits</h2>
+						<div class="advantages__items" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/01.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-54" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Conversion boosting
+										<br>
+										payment forms
+									</h3>
+									<p class="item-advantages__text" data-i18n="t-55" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										BWe have designed payment forms in several languages
+							​​backed by
+							extensive research of user behavior. It guarantees the greatest possible conversion designed for
+							your custom needs.
+									</p>
+								</div>
+							</div>
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/02.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-56" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Reliable data
+										<br>
+										protection
+									</h3>
+									<p class="item-advantages__text" data-i18n="t-57" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										No more worries about confiedential information.
+							Your payment details
+							are securely protected with top-tier encryption: audit-proven and compliant with international
+							standards PCI DSS 3.2.1.
+									</p>
+								</div>
+							</div>
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/03.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-58" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">User-friendly API</h3>
+									<p class="item-advantages__text" data-i18n="t-59" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Our cross-functional and intuitive API allows to
+							easily integrate
+							even customers with limited technical capacities. You will be ready to start at a moment's notice.
+									</p>
+								</div>
+							</div>
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/04.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-60" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Mass Payments</h3>
+									<p class="item-advantages__text" data-i18n="t-61" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Our global service for card payments has been
+							created for user
+							convenience and is available through API integration or a personal dashboard that is easy to
+							navigate.
+									</p>
+								</div>
+							</div>
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/05.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-62" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Cascade of Smart
+										<br>
+										Payments
+									</h3>
+									<p class="item-advantages__text" data-i18n="t-63" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										We have developed an innovative cascade of payments
+							based on neural
+							networks. Not only this system finds the best payment channels, but also improves their performance
+							after each transaction.
+									</p>
+								</div>
+							</div>
+							<div class="advantages__item item-advantages">
+								<div class="item-advantages__picture">
+									<img src="./assets/img/advantages/06.svg" alt="Image" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								</div>
+								<div class="item-advantages__info">
+									<h3 class="item-advantages__title" data-i18n="t-64" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										High
+										<br>
+										Conversion Rates
+									</h3>
+									<p class="item-advantages__text" data-i18n="t-65" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										We largely reduce the chance of failed transactions
+							thanks to a wide
+							network of acquiring banks and an AI-driven cascade, which leads to a smoother payment process for
+							everyone.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section id="geography" class="geography" data-fls-watcher="navigator">
+					<div class="grid-bg ba-grid anim">
+						<div class="inner"></div>
+					</div>
+					<div class="geography__wrapper" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+						<div class="geography__container">
+							<h2 class="geography__title" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								<span data-i18n="t-52" class="geography__title-span">
+									geography of
+									<br>
+									payments
+								</span>
+								<!-- geography of <br> payments -->
+								<span class="title-element" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									<span class="title-element-box">
+										<span data-i18n="t-51">COUNTRIES</span>
+									</span>
+								</span>
+							</h2>
+							<p class="geography__info" data-fls-dynamic=".geography, 575.98" data-i18n="t-50" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								The platform offers a
+					global payment
+					solution with support for multiple
+					currencies
+					and regional payment methods. It ensures seamless cross-border transactions while complying with local
+					regulations.
+							</p>
+						</div>
+						<img data-fls-dynamic=".geography, 575.98" class="geography-hero-image" src="./assets/img/geo-bg.svg" alt="Image">
+					</div>
+					<div class="geography__bottom" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+						<div data-fls-marquee="" data-fls-marquee-speed="300" data-fls-marquee-pause="" data-fls-marquee-direction="right" class="geography-running-line" data-fls-watcher="" data-fls-watcher-once="">
+							<div class="geography-running-item _blue" data-i18n="t-28">China</div>
+							<div class="geography-running-item" data-i18n="t-29">USA</div>
+							<div class="geography-running-item _blue" data-i18n="t-30">UK</div>
+							<div class="geography-running-item" data-i18n="t-31">India</div>
+							<div class="geography-running-item _blue" data-i18n="t-32">Saudi Arabia</div>
+							<div class="geography-running-item" data-i18n="t-33">England</div>
+							<div class="geography-running-item _blue" data-i18n="t-34">France</div>
+							<div class="geography-running-item" data-i18n="t-35">Australia</div>
+							<div class="geography-running-item _blue" data-i18n="t-28">China</div>
+							<div class="geography-running-item" data-i18n="t-29">USA</div>
+							<div class="geography-running-item _blue" data-i18n="t-30">UK</div>
+							<div class="geography-running-item _blue" data-i18n="t-31">India</div>
+							<div class="geography-running-item _blue" data-i18n="t-32">Saudi Arabia</div>
+							<div class="geography-running-item" data-i18n="t-33">England</div>
+							<div class="geography-running-item _blue" data-i18n="t-34">France</div>
+							<div class="geography-running-item" data-i18n="t-35">Australia</div>
+							<div class="geography-running-item _blue" data-i18n="t-28">China</div>
+							<div class="geography-running-item" data-i18n="t-29">USA</div>
+							<div class="geography-running-item _blue" data-i18n="t-31">India</div>
+							<div class="geography-running-item" data-i18n="t-32">Saudi Arabia</div>
+							<div class="geography-running-item _blue" data-i18n="t-33">England</div>
+							<div class="geography-running-item" data-i18n="t-34">France</div>
+						</div>
+						<div data-fls-marquee="" data-fls-marquee-speed="300" data-fls-marquee-pause="" data-fls-marquee-direction="left" class="geography-running-line" data-fls-watcher="" data-fls-watcher-once="">
+							<div class="geography-running-item" data-i18n="t-36">South Africa</div>
+							<div class="geography-running-item _blue" data-i18n="t-37">Canada</div>
+							<div class="geography-running-item" data-i18n="t-38">Bangladesh</div>
+							<div class="geography-running-item _blue" data-i18n="t-39">Egypt</div>
+							<div class="geography-running-item" data-i18n="t-40">Kenya</div>
+							<div class="geography-running-item _blue" data-i18n="t-41">Japan</div>
+							<div class="geography-running-item" data-i18n="t-42">Brazil</div>
+							<div class="geography-running-item _blue" data-i18n="t-36">South Africa</div>
+							<div class="geography-running-item" data-i18n="t-37">Canada</div>
+							<div class="geography-running-item _blue" data-i18n="t-36">South Africa</div>
+							<div class="geography-running-item" data-i18n="t-38">Bangladesh</div>
+							<div class="geography-running-item _blue" data-i18n="t-39">Egypt</div>
+							<div class="geography-running-item" data-i18n="t-40">Kenya</div>
+							<div class="geography-running-item _blue" data-i18n="t-41">Japan</div>
+							<div class="geography-running-item" data-i18n="t-42">Brazil</div>
+							<div class="geography-running-item _blue" data-i18n="t-36">South Africa</div>
+							<div class="geography-running-item" data-i18n="t-37">Canada</div>
+							<div class="geography-running-item _blue" data-i18n="t-36">South Africa</div>
+							<div class="geography-running-item" data-i18n="t-38">Bangladesh</div>
+							<div class="geography-running-item" data-i18n="t-39">Egypt</div>
+							<div class="geography-running-item _blue" data-i18n="t-40">Kenya</div>
+							<div class="geography-running-item" data-i18n="t-41">Japan</div>
+							<div class="geography-running-item _blue" data-i18n="t-42">Brazil</div>
+						</div>
+						<div data-fls-marquee="" data-fls-marquee-speed="300" data-fls-marquee-pause="" data-fls-marquee-direction="right" class="geography-running-line" data-fls-watcher="" data-fls-watcher-once="">
+							<div class="geography-running-item _blue" data-i18n="t-43">Turkey</div>
+							<div class="geography-running-item" data-i18n="t-44">Finland</div>
+							<div class="geography-running-item _blue" data-i18n="t-45">Malaysia</div>
+							<div class="geography-running-item" data-i18n="t-46">Romania</div>
+							<div class="geography-running-item _blue" data-i18n="t-47">Indonesia</div>
+							<div class="geography-running-item" data-i18n="t-43">Turkey</div>
+							<div class="geography-running-item _blue" data-i18n="t-45">Malaysia</div>
+							<div class="geography-running-item" data-i18n="t-48">Mexico</div>
+							<div class="geography-running-item _blue" data-i18n="t-44">Finland</div>
+							<div class="geography-running-item" data-i18n="t-46">Romania</div>
+							<div class="geography-running-item _blue" data-i18n="t-47">Indonesia</div>
+							<div class="geography-running-item" data-i18n="t-48">Mexico</div>
+							<div class="geography-running-item _blue" data-i18n="t-41">Japan</div>
+							<div class="geography-running-item" data-i18n="t-40">Kenya</div>
+							<div class="geography-running-item _blue" data-i18n="t-37">Canada</div>
+							<div class="geography-running-item" data-i18n="t-49">Poland</div>
+							<div class="geography-running-item _blue" data-i18n="t-39">Egypt</div>
+							<div class="geography-running-item" data-i18n="t-42">Brazil</div>
+							<div class="geography-running-item _blue" data-i18n="t-38">Bangladesh</div>
+							<div class="geography-running-item" data-i18n="t-43">Turkey</div>
+							<div class="geography-running-item _blue" data-i18n="t-45">Malaysia</div>
+							<div class="geography-running-item" data-i18n="t-44">Finland</div>
+						</div>
+					</div>
+				</section>
+				<section id="about" class="about" data-fls-watcher="navigator">
+					<div class="about__container">
+						<h2 class="about__title _title" data-i18n="t-24" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Meet Our Experts</h2>
+						<div class="about__body">
+							<div class="about__info">
+								<h3 class="about__info-title" data-i18n="t-25" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Synergistic
+						Excellence</h3>
+								<div class="about__text">
+									<p data-i18n="t-26" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Our team leverages years of experience into the creation of exceptional things. We
+							have teamed up
+							experts in Forex platform development, professionals from the gambling and betting industry, and
+							lead IT specialists who contributed into shaping the online banking landscape.
+									</p>
+									<p data-i18n="t-27" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+										Our profound experience allowed us to understand that every plan should have an
+							exit
+							strategy—that’s what we call Hedgehog. We strive to be your reliable processing partner and provide
+							a stable basis for your successful business model.
+									</p>
+								</div>
+							</div>
+							<div class="about__picture">
+								<img data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.5" src="./assets/img/about.svg" alt="Image">
+							</div>
+						</div>
+					</div>
+				</section>
+				<section id="contacts" class="contacts" data-fls-watcher="navigator">
+					<div class="contacts__container">
+						<form action="#" method="POST" class="contacts__form form-contact" data-fls-form="ajax" data-fls-form-popup="popup" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+							<div class="bt-spinner"></div>
+							<div class="form-contact__box">
+								<h2 class="form-contact__title" data-i18n="t-12">Send Us A Message</h2>
+								<div class="form-contact__wrapper">
+									<div class="form-contact__items">
+										<div class="form-contact__item">
+											<label for="name" data-i18n="t-13">name</label>
+											<input data-i18n="t-14" required id="name" data-fls-input="" autocomplete="off" type="text" name="form[]" placeholder="Enter your name" class="input">
+										</div>
+										<div class="form-contact__item">
+											<label for="company" data-i18n="t-15">company</label>
+											<input data-i18n="t-16" id="company" data-fls-input="" autocomplete="off" type="text" name="form[]" placeholder="Enter your company" class="input">
+										</div>
+										<div class="form-contact__item">
+											<label for="email" data-i18n="t-17">E-mail</label>
+											<input data-i18n="t-18" required id="email" data-fls-input="" autocomplete="off" type="email" name="form[]" placeholder="Enter your e-mail" class="input">
+										</div>
+									</div>
+									<div class="form-contact__txt">
+										<label for="txt" data-i18n="t-19">Message</label>
+										<textarea data-i18n="t-20" id="txt" data-fls-input="" autocomplete="off" name="form[]" placeholder="Enter your message" class="input"></textarea>
+									</div>
+								</div>
+								<div class="form-contact__actions">
+									<button type="submit" class="form-contact__btn" data-i18n="t-21">SEND</button>
+								</div>
+							</div>
+						</form>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__wrapper">
+					<div class="bg-animation" data-fls-bganimation="">
+						<div id="stars"></div>
+						<div id="stars2"></div>
+						<div id="stars3"></div>
+						<div id="stars4"></div>
+					</div>
+					<div class="footer__body">
+						<div class="footer__container">
+							<div class="footer__contact">
+								<p data-i18n="t-11" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Have any questions?</p>
+								<a href="mailto:yoyo@hedge-hog.io" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">yoyo@hedge-hog.io</a>
+								<span data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									Hedgehog Solutions Holding s.r.o.
+									<br>
+									Vašátkova 1009/22, Černý Most, 198 00 Praha 9, Czech Republic
+									<br>
+									Registration number: 176 62 605
+								</span>
+							</div>
+							<nav class="footer__nav" data-fls-dynamic=".bottom-footer__container, 768,1">
+								<ul data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									<li>
+										<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#solution" data-i18n="t-01">Solutions</a>
+									</li>
+									<li>
+										<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#advantages" data-i18n="t-02">Advantages</a>
+									</li>
+									<li>
+										<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#geography" data-i18n="t-03">Geography</a>
+									</li>
+									<li>
+										<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#about" data-i18n="t-04">About Us</a>
+									</li>
+									<li>
+										<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#contacts" data-i18n="t-05">Contacts</a>
+									</li>
+								</ul>
+							</nav>
+							<div class="footer__text" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								<span>h</span>
+								<span>e</span>
+								<span>d</span>
+								<span>g</span>
+								<span>e</span>
+								<span>h</span>
+								<span>o</span>
+								<span>g</span>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+						<div class="bottom-footer__container">
+							<p data-i18n="t-08">© 2025 HEDGEHOG. All rights reserved.</p>
+							<a href="" class="footer__logo" data-fls-scrollto-header="" data-fls-scrollto="#main">
+								<img src="./assets/img/logo-rose.svg" alt="Logo">
+							</a>
+							<div class="bottom-footer__right">
+								<nav>
+									<ul>
+										<li>
+											<a href="../../../document-one.html" data-i18n="t-09">AML/KYC</a>
+										</li>
+										<li>
+											<a href="../../../document-two.html" data-i18n="t-10">Terms of Service</a>
+										</li>
+									</ul>
+								</nav>
+								<ul>
+									<li>
+										<img src="./assets/img/mc.svg" alt="Image">
+									</li>
+									<li>
+										<img src="./assets/img/v.svg" alt="Image">
+									</li>
+									<li>
+										<img src="./assets/img/up.svg" alt="Image">
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+		<div data-fls-popup="popup" aria-hidden="true" class="popup">
+			<div data-fls-popup-wrapper="" class="popup__wrapper">
+				<div data-fls-popup-body="" class="popup__body">
+					<button data-fls-popup-close="" type="button" class="popup__close">
+						<svg width="34" height="34" viewbox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<rect x="0.000732422" y="31.1948" width="44.1138" height="3.52911" rx="1.76455" transform="rotate(-45 0.000732422 31.1948)" fill="#BBB2FF"></rect>
+							<rect x="2.49536" width="44.1138" height="3.52911" rx="1.76455" transform="rotate(45 2.49536 0)" fill="#BBB2FF"></rect>
+						</svg>
+					</button>
+					<div data-fls-popup-content="" class="popup__text">
+						<h2 class="popup__title" data-i18n="t-22">
+							Thank you for
+							<br>
+							Message!
+						</h2>
+						<p class="popup__info" data-i18n="t-23">Our Support Team will contact you soon</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

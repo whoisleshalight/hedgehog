@@ -1,0 +1,1871 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="keywords" content="hedgehog, HEDGEHOG, payment service solution, платежный сервис, онлайн платежи, платежные системы, финтех, mass payments, cascade payments, API интеграция, защита от мошенничества, forex платежи, игровые платежи">
+		<!-- //======================================================================================================================================================== -->
+		<meta name="description" content="Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="HEDGEHOG - Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:title" content="HEDGEHOG - Payment Service Solution to the most complicated payment tasks">
+		<meta property="og:url" content="https://hedge-hog.io/">
+		<meta property="og:site_name" content="HEDGEHOG">
+		<meta property="og:updated_time" content="2025-09-14T10:07:27+00:00">
+		<meta property="og:image" content="./assets/img/seo/seo.jpg">
+		<meta property="og:image:secure_url" content="./assets/img/seo/seo.jpg">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta property="og:image:alt" content="HEDGEHOG">
+		<meta property="og:image:type" content="image/jpeg">
+		<meta property="article:published_time" content="2025-09-24T09:55:52+00:00">
+		<meta property="article:modified_time" content="2025-09-24T10:07:27+00:00">
+		<link rel="icon" href="./assets/img/seo/favicon-150x150.png" sizes="32x32">
+		<link rel="icon" href="./assets/img/seo/favicon-300x300.png" sizes="192x192">
+		<link rel="apple-touch-icon" href="./assets/img/seo/favicon-300x300.png">
+		<meta name="msapplication-TileImage" content="./assets/img/seo/favicon-300x300.png">
+		<!-- //======================================================================================================================================================== -->
+		<style>
+			body {
+ 			background-color: #543EFA;
+
+ 		}
+
+ 		.loader {
+ 			position: fixed;
+ 			top: 0;
+ 			left: 0;
+ 			width: 100vw;
+ 			height: 100vh;
+ 			display: flex;
+ 			flex-direction: column;
+ 			z-index: 100;
+ 			background-color: #F580F7;
+ 			transition: all 0.6s ease-in-out 0s;
+ 		}
+
+ 		.loader__wrapper {
+ 			position: fixed;
+ 			top: 0;
+ 			left: 0;
+ 			width: 100vw;
+ 			height: 100vh;
+ 			display: flex;
+ 			flex-direction: column;
+ 			align-items: center;
+ 			justify-content: flex-end;
+ 			background-color: #543EFA;
+ 			transition: all 1.5s ease-in 0s;
+ 			overflow: hidden;
+ 			padding-bottom: 40px;
+ 		}
+
+ 		@media (max-width: toEm(575.98)) {
+ 			.loader__wrapper {
+ 				padding-bottom: 100px;
+ 			}
+ 		}
+
+ 		.loader__prc {
+ 			font-size: 24px;
+ 			font-weight: 600;
+ 			color: rgb(255, 255, 255);
+ 			z-index: 2;
+ 		}
+
+ 		@media (max-width: toEm(575.98)) {
+ 			.loader__prc {
+ 				font-size: 26px;
+ 			}
+ 		}
+
+ 		[data-fls-loaded] .loader,
+ 		[data-fls-loaded] .loader__wrapper {
+ 			/* transform: translateY(-100vh); */
+ 			opacity: 0;
+ 			visibility: hidden;
+ 			pointer-events: none;
+ 		}
+
+
+
+
+ 		.loading-text span:nth-child(1) {
+ 			animation: blur-text 1.5s 0s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(2) {
+ 			animation: blur-text 1.5s 0.2s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(3) {
+ 			animation: blur-text 1.5s 0.4s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(4) {
+ 			animation: blur-text 1.5s 0.6s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(5) {
+ 			animation: blur-text 1.5s 0.8s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(6) {
+ 			animation: blur-text 1.5s 1s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(7) {
+ 			animation: blur-text 1.5s 1.2s infinite linear alternate;
+ 		}
+
+ 		.loading-text span:nth-child(8) {
+ 			animation: blur-text 1.5s 1.4s infinite linear alternate;
+ 		}
+
+ 		@keyframes blur-text {
+ 			0% {
+ 				filter: blur(0px);
+ 			}
+
+ 			100% {
+ 				filter: blur(4px);
+ 			}
+ 		}
+		</style>
+		<title>Home Page</title>
+		<script type="module" crossorigin="" src="./js/app.min.js?v=1759067832255"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/app.min.css?v=1759067832255">
+		<link rel="stylesheet" crossorigin="" href="./css/documentone.min.css?v=1759067832255">
+	</head>
+	<!-- _light -->
+	<body class="_light">
+		<div class="loader">
+			<div class="loader__wrapper">
+				<div class="loader__prc">
+					<div class="loading-text">
+						<span class="loading-text-words">L</span>
+						<span class="loading-text-words">O</span>
+						<span class="loading-text-words">A</span>
+						<span class="loading-text-words">D</span>
+						<span class="loading-text-words">I</span>
+						<span class="loading-text-words">N</span>
+						<span class="loading-text-words">G</span>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="" class="header">
+				<div class="header__container">
+					<div class="header__logo">
+						<a href="./">
+							<img src="./assets/img/logo-blue.svg" alt="Logo image">
+						</a>
+					</div>
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="./#solution" class="menu__link" data-i18n="t-01">Solutions</a>
+								</li>
+								<li class="menu__item">
+									<a href="./#advantages" class="menu__link" data-i18n="t-02">Advantages</a>
+								</li>
+								<li class="menu__item">
+									<a href="./#geography" class="menu__link" data-i18n="t-03">Geography</a>
+								</li>
+								<li class="menu__item">
+									<a href="./#about" class="menu__link" data-i18n="t-04">About Us</a>
+								</li>
+								<li class="menu__item">
+									<a href="./#contacts" class="menu__link" data-i18n="t-05">Contacts</a>
+								</li>
+							</ul>
+							<div class="menu__bg-text">HEDGEHOG</div>
+						</nav>
+					</div>
+					<div class="header__actions actions-header" data-fls-dynamic=".menu__body, 1023.98,1">
+						<div class="lang">
+							<button type="button" class="lang-btn">
+								<div class="lang-btn__wrapper">
+									<p>En</p>
+									<svg width="16" height="10" viewbox="0 0 16 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+										<path d="M13.8965 0.83334L15.0215 1.9203L7.52148 9.16667L0.0214837 1.9203L1.14648 0.833341L7.52148 6.96688L13.8965 0.83334Z" fill="#543EFA"></path>
+									</svg>
+								</div>
+							</button>
+							<ul>
+								<li>
+									<button type="button" id="enButton" class="lang-btn-main" data-lang="En">ENGLISH</button>
+								</li>
+								<li>
+									<button type="button" id="ruButton" class="lang-btn-main" data-lang="Ru">RUSSIAN</button>
+								</li>
+							</ul>
+						</div>
+						<div class="actions-header__box">
+							<a href="./#contacts" class="btn-rose">
+								<span data-i18n="t-06">CONTACT US</span>
+							</a>
+							<a href="https://cabinet.hedge-hog.io" class="btn-green" data-i18n="t-07">LOG IN</a>
+						</div>
+					</div>
+					<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+						<span></span>
+					</button>
+				</div>
+			</header>
+			<main class="page">
+				<section class="document">
+					<div class="document__container">
+						<div class="document__content">
+							<aside class="document-nav">
+								<nav>
+									<ul>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-01">1. DEFINITIONS AND INTERPRETATION</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-02">2. THE SUBJECT OF THE AGREEMENT</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-03">3. THE RIGHTS AND OBLIGATIONS OF THE PAYMENT PROVIDER</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-04">4. THE RIGHTS AND OBLIGATIONS OF THE MERCHANT</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-05">5. THE RESERVE AMOUNT</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-06">6. CHARGEBACKS</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-07">7. SETTLEMENT PROCEEDURE</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-08">8. LIABILITY OF THE PARTIES</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-09">9. CONFIDENTIALITY OF INFORMATION</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-10">10. DATA PROTECTION</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-11">11. FORCE MAJEURE</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-12">12. SUSPENSION OF SERVICE</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-13">13. PENALTIES</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-14">14. TERMINATION</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-15">15. CHANGE OF TERMS AND CONDITIONS</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-16">16. TAXES</a>
+										</li>
+										<li>
+											<a href="#" data-fls-scrollto-header="" data-fls-scrollto-top="30" data-fls-scrollto="#doc-17">17. MISCELLANEOUS</a>
+										</li>
+									</ul>
+								</nav>
+							</aside>
+							<div class="document__body">
+								<div class="document__head">
+									<h1>Terms of Service</h1>
+									<div class="document__actions">
+										<a href="files/Terms_of_Service.pdf" download="">
+											<svg width="13" height="13" viewbox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+												<path d="M6.4993 0C6.23341 0 6.01782 0.215585 6.01782 0.481481V8.4672L2.71058 5.16006C2.52273 4.97198 2.21757 4.97198 2.02973 5.16006C1.84165 5.34802 1.84165 5.65294 2.02973 5.8409L6.15857 9.96974C6.181 9.99221 6.20575 10.0123 6.23226 10.03C6.24418 10.038 6.25709 10.0435 6.26952 10.0503C6.28462 10.0585 6.29915 10.0676 6.31515 10.0743C6.33102 10.0809 6.34758 10.0846 6.36393 10.0894C6.37766 10.0935 6.39081 10.0988 6.40501 10.1016C6.43614 10.1078 6.4677 10.1111 6.4993 10.1111C6.53091 10.1111 6.56247 10.1078 6.59359 10.1016C6.6078 10.0988 6.62095 10.0935 6.63468 10.0894C6.65103 10.0846 6.66759 10.0809 6.68346 10.0743C6.69946 10.0676 6.71399 10.0585 6.72908 10.0503C6.74151 10.0435 6.75443 10.038 6.76635 10.03C6.79285 10.0123 6.81761 9.99221 6.84003 9.96974L10.9689 5.8409C11.157 5.65294 11.157 5.34802 10.9689 5.16006C10.781 4.97198 10.4759 4.97198 10.288 5.16006L6.98079 8.4672V0.481481C6.98079 0.215585 6.7652 0 6.4993 0Z" fill="#F580F7"></path>
+												<path d="M12.5185 7.94434C12.2526 7.94434 12.037 8.15992 12.037 8.42582V12.0369H0.962963V8.42582C0.962963 8.15992 0.747378 7.94434 0.481481 7.94434C0.215585 7.94434 0 8.15992 0 8.42582V12.5184C0 12.7843 0.215585 12.9999 0.481481 12.9999H12.5185C12.7844 12.9999 13 12.7843 13 12.5184V8.42582C13 8.15992 12.7844 7.94434 12.5185 7.94434Z" fill="#F580F7"></path>
+											</svg>
+											<span>Terms_of_Service.pdf</span>
+										</a>
+										<div class="document__date">
+											<span>Last modification:</span>
+											<span>02 March 2025</span>
+										</div>
+									</div>
+								</div>
+								<div class="document__items">
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-01">
+										<h2 class="item-document__title">1. DEFINITIONS AND INTERPRETATION</h2>
+										<p>In this Agreement the following terms shall have the following meanings:</p>
+										<ul>
+											<li>
+												1.1.
+												<span>Acquirer</span>
+												or
+												<span>Acquiring Bank</span>
+												means a
+									third-party financial institution which is in an
+									arrangement with the Payment Provider in
+									connection with which it enables the Payment
+									Provider and Merchant to (a) accept payment by
+									Cardholders using Cards; and (b) receive value
+									in respect of Card payments. In certain cases,
+									the Payment Provider shall be the Acquirer as
+									shall be notified to the Merchant and the
+									provisions of this Agreement shall be read
+									accordingly.
+											</li>
+											<li>
+												1.2.
+												<span>Authorisation</span>
+												- electronic procedure of the
+									International Payment Systems in order to get
+									permit of the Issuer to conduct a Transaction
+									after proper verification of the Card, Transaction
+									Data, results of identification of the Cardholder
+									and adequacy of funds on the Card account.
+											</li>
+											<li>
+												1.3.
+												<span>Applicable Law</span>
+												means any and all international
+									treaty or cooperative arrangement, foreign,
+									national, local and other laws, statutes,
+									regulations, rules, codes, directives and
+									ordinances, judicial orders and judgments,
+									enacted, adopted, issued or promulgated by the
+									regulators, authorities, courts and government
+									bodies having jurisdiction over the parties
+									and/or the subject matter, including but not
+									limited to anti-money laundering and terrorist
+									financing regulations, consumer protection
+									laws, consumer credit laws and Data Protection
+									Laws, all of the above to the extent applicable
+									to a party, to the performance or business of
+									that party or to the services provided by or on
+									behalf of that party.
+											</li>
+											<li>
+												1.4.
+												<span>Business Day</span>
+												means a day other than
+									Saturday, Sunday or holiday observed by the
+									Payment Provider on which banks are open for
+									normal banking business in Czech Republic.
+											</li>
+											<li>
+												1.5.
+												<span>Card(s)</span>
+												- payment card branded as Visa, Visa
+									Electron, MasterCard, Maestro or other card
+									schemes that shall be used as the means of
+									payment when conducting the Transaction.
+											</li>
+											<li>
+												1.6.
+												<span>Cardholder</span>
+												- is the private individual or entity to
+									whom a Card is issued or who is otherwise
+									authorised to use a Card; in the context of the
+									purchase of goods or services, the term
+									Cardholder shall be deemed to include a
+									reference to the customer purchasing the goods
+									or services if different from the Cardholder.
+											</li>
+											<li>
+												1.7.
+												<span>Card issuer</span>
+												- is the person or entity issuing a
+									Card to a Cardholder.
+											</li>
+											<li>
+												1.8.
+												<span>Chargeback</span>
+												- a claim of the Issuer in relation to
+									the Transaction drawn up according to the Rules
+									of the International Payment Systems.
+											</li>
+											<li>
+												1.9.
+												<span>Commission Fees</span>
+												- Payment Provider’s
+									remuneration for the services provided to the
+									Merchant under this Agreement. Amount of
+									Commission Fees and schedule of processing
+									payments by Card or other payment services is
+									mentioned in Annex A of the Agreement.
+											</li>
+											<li>
+												1.10.
+												<span>Confidential Information</span>
+												- means any
+									information which is marked as “confidential” or
+									“proprietary” or should reasonably be expected
+									to be confidential or proprietary having regard to
+									the context of disclosure or the nature of the
+									information; without prejudice to the generality
+									of the foregoing, the terms of this Agreement as
+									well as business plans, data, strategies,
+									methods, customer and client lists, technical
+									specifications, transaction data shall be deemed
+									confidential
+											</li>
+											<li>
+												1.11.
+												<span>E-Shop</span>
+												- online electronic environment
+									(website) of the Merchant where the Merchant
+									offers its goods and services. Regarding each
+									new E-Shop the Merchant sends completed
+									Merchant MID Application and any related
+									documents to the Payment Provider in
+									electronic form.
+											</li>
+											<li>
+												1.12.
+												<span>E-wallet</span>
+												– a digital wallet used for
+									cryptocurrency transactions made online for the
+									purpose of remittance.
+											</li>
+											<li>
+												1.13.
+												<span>International Payment System</span>
+												means any
+									payment card scheme, including but not limited
+									to VISA, MasterCard®, Discover and American
+									Express, and the rules and procedures
+									governing the making and accepting of
+									Payments as stipulated by the relevant Provider,
+									including but not limited to payment agreements
+									between a Provider and intermediary payment
+									service providers and/or Payment Provider, both
+									hereinafter referred to as
+												<span>“the International Payment Systems”.</span>
+											</li>
+											<li>
+												1.14.
+												<span>Issuer</span>
+												- credit institution or another legal
+									person who issued the Card.
+											</li>
+											<li>
+												1.15.
+												<span>Merchant Application</span>
+												- an electronic form
+									which contains detailed information on the
+									Merchant, types of goods and services, as well
+									as types of Cards acceptable for payment and
+									account number where the Transactions
+									Amounts shall be transferred. Merchant’ s
+									Application includes a statement of Merchant’s
+									financial condition, a detailed description of the
+									characteristics of Merchant’s business or
+									organisation, and any related information.
+											</li>
+											<li>
+												1.16.
+												<span>MID Application</span>
+												- (Merchant identification
+									number) application in electronic form sent to
+									the Payment Provider by the Merchant in order
+									to register a new address of the E-shop and/or
+									new E-Shop.
+											</li>
+											<li>
+												<span>PCIDSS</span>
+												- (Payment Card Industry Security
+									Standard) International Payment Systems
+									developed safety requirements for Card and
+									Transaction Data registration, archiving and for
+									other non-cash transactions related activities.
+											</li>
+											<li>
+												1.18.
+												<span>Refund</span>
+												- procedure of processing the
+									transaction of returning the Transaction Amount
+									to the Cardholder.
+											</li>
+											<li>
+												1.19.
+												<span>Rules of the International Payment Systems</span>
+												-
+									any provisions regardless of their form: rules,
+									instructions, recommendations, etc. for Visa
+									and/or MasterCard Worldwide and other
+									depending on the context, which regulate the
+									use of their trademarks, processing of the
+									Transactions, technical requirements for the
+									Data processing relating to the Transaction, as
+									well as other provisions on acceptance of the
+									Cards.
+											</li>
+											<li>
+												1.20.
+												<span>Reserve amount</span>
+												- monetary funds of the
+									Merchant secured for benefit of the Payment
+									Provider that shall guarantee discharge of
+									obligations of the Merchant under the
+									Agreement.
+											</li>
+											<li>
+												1.21.
+												<span>Software</span>
+												- means the IT technology provided to
+									the Merchant by Hedgehog Solutions in order to
+									get and process payments.
+											</li>
+											<li>
+												1.22.
+												<span>Successful Authorisation</span>
+												- consent of the
+									Issuer to conduct the Transaction and to write
+									off the Transaction Amount and commission
+									fees (if there are any) from the account of the
+									Cardholder.
+											</li>
+											<li>
+												1.23.
+												<span>Schedule of Fees</span>
+												- an Annex A to this
+									Merchant Service Agreement, specifying
+									commission fees for using services provided by
+									Payment Provider.
+											</li>
+											<li>
+												1.24.
+												<span>Transaction</span>
+												- financial operation with the Card
+									resulting in payment for any of the goods or
+									services of the Merchant. A service under this
+									Agreement is also a transfer of the funds and
+									replenishment of the account existing in the
+									electronic environment via the Card if such a
+									service is provided by the Merchant.
+											</li>
+											<li>
+												1.25.
+												<span>Transaction Amount</span>
+												- sum of money specified
+									in the inquiry for Authorisation of Transaction
+									confirmed by the Issuer for conducting the
+									Transaction (Successful Authorisation).
+											</li>
+											<li>
+												1.26.
+												<span>Transaction Data</span>
+												- is the written or electronic
+									record of a Transaction, including but not limited
+									to an authorisation code or settlement record.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-02">
+										<h2 class="item-document__title">2. THE SUBJECT OF THE AGREEMENT</h2>
+										<ul>
+											<li>
+												2.1. The present MERCHANT SERVICE
+									AGREEMENT together with
+												<span>Annex A</span>
+												hereto to
+									this Agreement applies to services provided by
+									the Payment Provider to Merchant;
+											</li>
+											<li>
+												2.2. Any Additional agreements to the Agreement,
+									which are concluded during the term of the
+									present Agreement and are associated with it,
+									represent
+												<span>Annex B.</span>
+												In case the Additional
+									agreement is concluded, the processing
+									conditions stipulated in Annex B shall prevail.
+											</li>
+											<li>
+												2.3. The Payment Provider shall provide the
+									Merchant with a personal account. The Payment
+									Provider shall on a daily, a weekly, and a
+									monthly basis form reports of all transactions
+									for each previous period in the personal
+									account of the Merchant. The Payment Provider
+									shall ensure that these reports are available for
+									downloading by the Marchant. If formation and /
+									or downloading option cannot be performed by
+									the Payment Provider, the Payment Provider
+									undertakes to send reports to the specified
+									Merchant’s email.
+											</li>
+											<li>
+												2.4. Within the frame of the MERCHANT SERVICE
+									AGREEMENT and to ensure acceptance of the
+									Cards in the E-Shop and provision other
+									payment services, the Payment Provider shall:
+											</li>
+											<li>
+												2.4.1. provide the Merchant with the possibility to use
+									the Payment Provider’s connection to the
+									International Payment Systems;
+											</li>
+											<li>
+												2.4.2. transfer the Transaction Amounts to the account
+									set forth in the Agreement;
+											</li>
+											<li>2.4.3. perform other actions pursuant to provisions of
+									the Agreement.</li>
+											<li>
+												2.5. Within the frame of the Agreement the Merchant
+									shall:
+												<ul>
+													<li>
+														2.5.1. exercise proper monitoring and maintain
+											statistics in the Transactions and received
+											Chargebacks according to the Rules of the
+											International Payment Cards and provisions of
+											the Agreement, it’s Annex/es reporting;
+													</li>
+													<li>2.5.2. provide Chargebacks processing and ensure
+											refund procedures;</li>
+													<li>
+														2.5.3. accept the Cards for payment in the E-Shop
+											and/ or other payment services according to the
+											provisions of this Agreement, all its Annexes
+											and the Rules of the International Payment
+											Systems;
+													</li>
+													<li>
+														2.5.4. perform other actions according to the
+											provisions of the Agreement.
+													</li>
+												</ul>
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-03">
+										<h2 class="item-document__title">3. THE RIGHTS AND OBLIGATIONS OF THE
+								PAYMENT PROVIDER</h2>
+										<ul>
+											<li>
+												3.1. Within the frame of this Agreement the Payment
+									Provider shall provide following services:
+												<ul>
+													<li>3.1.1. Card processing services;</li>
+													<li>3.1.2. Other processing and settlement services;</li>
+													<li>3.1.3. Chargeback management;</li>
+													<li>3.1.4. Software.</li>
+												</ul>
+											</li>
+											<li>
+												3.2. The Payment Provider shall provide all Services
+									in accordance with the Agreements, its
+									Annexes, all applicable legislation.
+											</li>
+											<li>
+												3.3. Hedgehog Solutions shall be obliged under the
+									request of the Merchant to provide to the
+									Merchant a complete form of the transaction
+									from the Acquiring bank (with Invoice id/RRN) in
+									relation to money which have been withheld by
+									the Acquiring bank.
+											</li>
+											<li>
+												3.4. The Payment Provider shall deduct Commission
+									Fees and sum of Reserve Amount.
+											</li>
+											<li>
+												3.5. The Payment Provider shall be entitled:
+												<ul>
+													<li>
+														3.5.1. to request reasonably Transaction documents
+											and other related documents from the Merchant
+											at any time;
+													</li>
+													<li>
+														3.5.2. up to 10 (ten) days to delay transfer of the
+											Transaction Amounts regarding the Transactions
+											which must be checked up additionally on the
+											grounds of a Chargeback or any other
+											information proving illegality of the Transaction,
+											activity of the Merchant and/or E-Shop
+											according to the Rules of the International
+											Payment Systems;
+													</li>
+													<li>
+														3.5.3. up to 180 (one hundred eighty) days to delay
+											transfer of the Transaction Amounts, regarding
+											the Transactions in relation to which there were
+											received Chargebacks, as well as if the
+											Merchant has not provided the Payment
+											Provider with the Transaction
+											documents/information. After the Payment
+											Provider has been properly notified of the
+											decision taken by the International Payment
+											System about rejection of Chargeback and as of
+											receiving the sums specified in this clause from
+											the International Payment Systems, the
+											Payment Provider shall transfer such sums to
+											the Merchant within 7 (seven) Business days.
+											Should the Chargebacks be satisfied, the sums
+											specified in this Clause shall be used for
+											redemption of liabilities towards the
+											Cardholder/АРМ user and, thus, shall not be
+											transferred to the Merchant.
+													</li>
+													<li>
+														3.5.4. to suspend acceptance of the cards and
+											transfer of the Transaction Amounts until all the
+											circumstances are clarified, if the Payment
+											Provider has received information that the
+											certain Transactions relate to legalisation of the
+											funds received in a criminal way or financing of
+											terrorism or the Merchant is not complying with
+											Anti Money Laundering (AML) rules. The
+											Payment Provider shall unilaterally take a
+											decision on resumption of accepting the Cards
+											and transfers of the Transaction Amounts on the
+											grounds of available information and
+											recommendations of the International Payment
+											Systems;
+													</li>
+													<li>
+														3.5.5. to suspend acceptance of the Cards and
+											provision of other payment services and
+											transfers of the Transaction Amounts until all the
+											circumstances are clarified if in the activity of
+											the Merchant and/or the E-Shop there have
+											been established breaches of provisions of the
+											Agreement and/or the Rules of the International
+											Payment Systems. The Payment Provider shall
+											unilaterally take a decision on resumption of
+											accepting the Cards/provision of other payment
+											services and transfers of the Transaction
+											Amounts on the grounds of available
+											information and recommendations of the
+											International Payment Systems;
+													</li>
+													<li>
+														3.5.6. to deduct the following sums from any account
+											of the Merchant in the Payment Provider in the
+											amount of:
+													</li>
+													<li>
+														3.5.7. satisfied Chargeback, as well as commission
+											fees and arbitration costs relating to
+											consideration and processing of Chargebacks;
+													</li>
+													<li>
+														3.5.8. documented fines imposed on the Payment
+											Provider by the International Payment Systems
+													</li>
+													<li>
+														3.5.9. in connection with breach of the Rules of the
+											International Payment Systems by the
+											Merchant;
+													</li>
+													<li>
+														3.5.10. documented non-fulfilment of obligations by
+											the Merchant to the Payment Provider;
+													</li>
+													<li>
+														3.5.11. direct and documented damages caused to
+											the Payment Provider by actions of the
+											Merchant;
+													</li>
+													<li>
+														3.5.12. direct and documented damages caused to
+											the Payment Provider because of proceedings
+											actions mentioned in the Agreement;
+													</li>
+													<li>3.5.13. use the Reserve Amount according to the
+											Agreement;</li>
+													<li>
+														3.5.14. to unilaterally revise cooperation conditions
+											under the Agreement, having informed the
+											Merchant 3 (three) days beforehand, as well as
+											to revise practicability of such a cooperation
+											with the Merchant in connection with changes in
+											the Rules of the International Payment Systems
+											that significantly influence further execution of
+											the Agreement, as well as in connection with
+											suspicions of breaching the Rules of the
+											International Payment Systems by the
+											Merchant;
+													</li>
+													<li>
+														3.5.15. to unilaterally accept or reject the received
+											Merchant Application and MID Application due
+											to compliance reason;
+													</li>
+													<li>
+														3.5.16. to impose relevant fine on the Merchant if the
+											Payment Provider has determined the Merchant
+											violate provisions of the Agreement or Rules of
+											the International Payment Systems. The
+											Payment Provider unilaterally defines amount of
+											the fine considering fines imposed in such
+											cases by the International Payment Systems.
+											The Merchant holds full financial responsibility
+											to all and any claims represented by VISA or
+											MasterCard or other card schemes or the
+											Payment Provider;
+													</li>
+													<li>
+														3.5.17. upon three days written notice, to change the
+											Fees or add new charges or fees due to
+											changes in the Services which are made at the
+											Merchant’s request. The Payment Provider shall
+											also have the right, in its sole discretion, to
+											change Fees or add new charges or fees for any
+											other reason at any time upon prior notification
+											and send the relevant Additional agreement to
+											the Merchant.
+													</li>
+												</ul>
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-04">
+										<h2 class="item-document__title">4. THE RIGHTS AND OBLIGATIONS OF THE
+								MERCHANT</h2>
+										<ul>
+											<li>
+												4.1. The Merchant shall undertake:
+												<ul>
+													<li>
+														4.1.1. to accept the Cards from the Cardholder users
+											listed in the Merchant Application as the means
+											of payment for the goods and services offered
+											by the Merchant in the E-Shop;
+													</li>
+													<li>
+														4.1.2. to accept the Cards Payments as the means of
+											payment only for the goods and services that
+											are in conformity with the types of commercial
+											activity of the Merchant specified in the
+											Merchant Application and other documents,
+											submitted Merchant;
+													</li>
+													<li>
+														4.1.3. to follow the legislation on the territory on which
+											the Merchant has its business activity;
+													</li>
+													<li>
+														4.1.4. to follow the Rules of the International Payment
+											Systems and provide observation of technical
+											requirements set by the International Payment
+											Systems;
+													</li>
+													<li>
+														4.1.5. in proper time and in the necessary volume to
+											inform its employees, officials and involved
+											persons with the topical provisions of the
+											Agreement and the Rules of the International
+											Payment Systems, as well as to monitor
+											observation of provisions of the aforementioned
+											documents while the validity of the Agreement;
+													</li>
+													<li>
+														4.1.6. to inform the Payment Provider immediately, but
+											not later than within 3 (three) Business days, of
+											any cases of fraud or other illegal operations
+											with the Cards determined by the Merchant;
+													</li>
+													<li>
+														4.1.7. in case of received Chargebacks to act
+											according to the Rules of the International
+											Payment Systems on consideration of
+											Chargebacks:
+													</li>
+													<li>
+														4.1.8. to assist the Payment Provider in consideration
+											of Chargebacks to the extent as it is necessary
+											at the Payment Provider ’s discretion;
+													</li>
+													<li>
+														4.1.9. to provide the documents confirming the
+											Transaction, as well as to give explanations in
+											relation to the received Chargeback
+											immediately, but not later than within 3 (three)
+											days from the moment of reception of the
+											Payment Provider inquiry;
+													</li>
+													<li>
+														4.1.10. to inform the Payment Provider about its
+											decision to satisfy the Chargeback or to appeal
+											against it by submitting requested documents
+											on the certain Transaction to the Payment
+											Provider immediately, but not later than within 3
+											(three) days after the Payment Provider’s
+											inquiry;
+													</li>
+													<li>
+														4.1.11. to return the Transaction Amounts to the
+											Cardholder user in full or in parts depending on
+											the rules of the Merchant about cancelled
+											Transactions if the Cardholder shall refuse from
+											the goods or the services purchased via the
+											Transaction;
+													</li>
+													<li>
+														4.1.12. to return the Transaction Amounts in full m the
+											cases envisaged in the Rules of the International
+											Payment Systems;
+													</li>
+													<li>
+														4.1.13. to keep the Transaction confirmation records
+											in electronic or printed format 2 (two) years from
+											the date of the Transaction;
+													</li>
+													<li>
+														4.1.14. to exclusively use the Software for acceptance
+											of the cards in the E-Shop;
+													</li>
+													<li>
+														4.1.15. every day to realise the procedure set by
+											Software which provides generalisation of
+											information on the Transaction conducted by
+											the Merchant during a Business Day, including
+											rejected and returned transactions (end of the
+											fiscal day);
+													</li>
+													<li>
+														4.1.16. to inform the Payment Provider immediately,
+											but not later than within 3 (three) days, of all
+											changes in information specified in the
+											Agreement or another information what the
+											Merchant gave to the Payment Provider,
+											submitting the documents confirming such a
+											notification;
+													</li>
+													<li>
+														4.1.17. to provide the Payment Provider immediately,
+											but not later than within 3 (three) Business days,
+											with information what the Payment Provider
+											shall need for execution of the Agreement;
+													</li>
+													<li>4.1.18. to provide the Reserve Amount;</li>
+													<li>
+														4.1.19. within 10 (ten) days to pay the Payment
+											Provider's invoice in case if on the accounts of
+											the Merchant there are not sufficient monetary
+											funds to perform the operations listed in
+											Sub-Clause 3.5.6;
+													</li>
+													<li>
+														4.1.20. to pay to the Payment Provider the
+											Commission Fees, which the Merchant
+											irrevocably entrust and authorize the Payment
+											Provider to deduct from any account of
+											Merchant with the Payment Provider or deduct
+											from the Transaction Amounts.
+													</li>
+												</ul>
+											</li>
+											<li>
+												4.2. The Merchant shall not be entitled:
+												<ul>
+													<li>
+														4.2.1. to fix additional fees for the payments via the
+											Card and other payment services stipulated in
+											Annex A to this Agreement, unless the
+											Applicable law stipulates the opposite, and the
+											Payment Provider has accepted such a fee
+											according to the Rules of the International
+											Payment Systems. In case the additional fee is
+											stipulated in the laws, it shall not be levied
+											separately but must be included in the
+											Transaction Amount. Cardholder must be
+											informed before the Transaction by Merchant
+											about any additional fees (surcharging);
+													</li>
+													<li>4.2.2. to set minimal or maximal Transaction Amount;</li>
+													<li>
+														4.2.3. to accept the Card in order to pay or refinance
+											already existing obligations, i.e. the Merchant
+											shall accept the Card only as the means of
+											payment for certain goods and services;
+													</li>
+													<li>
+														4.2.4. within the frame of the Transaction to issue cash
+											to the Cardholder;
+													</li>
+													<li>
+														4.2.5. within the frame of the Transaction to issue a
+											commercial cheque, bill or any other document
+											with which it is possible to make next payments;
+													</li>
+													<li>4.2.6. to divide the Transaction into parts;</li>
+													<li>
+														4.2.7. to accept the Card as the means of payment for
+											the commercial activity of third persons;
+													</li>
+													<li>4.2.8. to issue electronic money as a result of the
+											Transaction;</li>
+													<li>
+														4.2.9. to use the Transaction Data for other purposes
+											except lawful processing the Data of the
+											Transaction according the Rules of the
+											International Payment Systems.
+													</li>
+												</ul>
+											</li>
+											<li>4.3. The Merchant shall be entitled:</li>
+											<li>
+												4.4. to use the Services once the Payment Provider
+									has satisfied certain verification and due
+									diligence requirements, as such requirements
+									may be changed by the Payment Provider, at its
+									sole discretion, from time to time;
+												<ul>
+													<li>
+														4.4.1. to receive the services of the Payment Provider
+											on provision of acceptance of the Cards rules in
+											the E-Shop and the services of the Payment
+											Provider on transfer of the Transaction Amounts
+											to the account set forth in the Merchant
+											Application;
+													</li>
+													<li>
+														4.4.2. to receive the services of the Payment Provider
+											on the software and technical maintenance;
+													</li>
+													<li>
+														4.4.3. The Merchant shall irrevocably entrust and
+											authorise the Payment Provider, without any
+											additional agreement or authorisation, to deduct
+											the monetary funds of the Merchant in order to
+											perform the operations listed in Sub-Clause
+											3.5.6;
+													</li>
+													<li>
+														4.4.4. to notify Payment Provider promptly of any
+											changes which may occur from time to time
+											regarding any documents and information it
+											provided as well as with respect to the Client’s
+											financial standing and ability to meet its
+											obligations herein. Without derogating from the
+											generality of the aforementioned obligation, the
+											Merchant shall provide Payment Provider with
+											advance notice of Merchant’s intent to: (a)
+											transfer or sell any substantial part of its total
+											assets, or liquidate; (b) change in the type of
+											traffic and services offered and/or delivered by
+											Merchant; (c) change in Merchant’s trading
+											names, primary contact information; physical
+											address(s); web address(s); URLs or domain
+											names; address of each of the Merchant’s
+											offices/locations; (d) expand its operations into
+											any jurisdiction other than those notified to
+											Payment Provider as at the date of this
+											Agreement; (e) make technical alterations to
+											Merchant’s website(s) which may affect
+											integration with the payment procedures utilized
+											by Hedgehog Solutions; or (f) enter into any joint
+											venture, partnership or similar business
+											arrangement whereby any person or entity not a
+											party to this Agreement assume any interest in
+											the Merchant’s business. Any changes
+											regarding Merchant’s Payment Account details
+											for the purpose of remittances, must receive
+											Payment Provider’s prior written approval,
+											which shall not be unreasonably withheld. The
+											Merchant shall further provide Hedgehog
+											Solutions with immediate notice of the actual
+											change as it happens.
+													</li>
+												</ul>
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-05">
+										<h2 class="item-document__title">5. THE RESERVE AMOUNT</h2>
+										<ul>
+											<li>
+												5.1. The Payment Provider shall deduct the Reserve
+									Amount from the Transaction Amounts upon
+									entrance of the Transaction Amounts from the
+									International Payment Systems.
+											</li>
+											<li>
+												5.2. The Reserve Amount shall be set in Annex A of
+									the Merchant Service Agreement.
+											</li>
+											<li>
+												5.3. The Payment Provider may unilaterally and
+									without prior notification use the Reserve
+									Amount with the aim to:
+												<ul>
+													<li>
+														5.3.1. return the Transaction Amounts to the
+											Cardholder user for the satisfied Chargebacks,
+											as well as to pay commission fees and costs of
+											arbitration relating to consideration and
+											processing of Chargebacks;
+													</li>
+												</ul>
+											</li>
+											<li>
+												5.4. pay documented fines imposed by the
+									International Payment Systems on the Payment
+									Provider because of the Rules of the
+									International Payment Systems breached by the
+									Merchant;
+											</li>
+											<li>
+												5.5. pay fines and exclusion of losses incurred by
+									the Payment Provider due to non-compliance
+									and violation of the AML/KYC rules by the
+									Merchant.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-06">
+										<h2 class="item-document__title">6. CHARGEBACKS</h2>
+										<ul>
+											<li>
+												6.1. Chargeback Limits for card payments - the
+									maximum monthly chargeback rate is the lower
+									of:
+												<ul>
+													<li>
+														1% of transactions processed in one calendar
+											month; or
+														<br>
+														100 chargebacks per calendar month
+													</li>
+												</ul>
+											</li>
+											<li>
+												6.2. For each chargeback above the aforementioned
+									maximum number of chargebacks for card
+									payments, Payment Provider will charge an
+									excess chargeback processing fee set forth in
+									the Merchant Service Agreement and Annex A
+									thereto.
+											</li>
+											<li>
+												6.3. For each chargeback above the aforementioned
+									maximum number of chargebacks for VISA or
+									MasterCard card payments, the Payment
+									Provider will charge an excess chargeback
+									processing fee of EUR 100.00 in addition to the
+									regular chargeback processing fee as shown in
+									the Annex A. This shall be without prejudice to
+									the Payment Provider further rights and claims
+									for indemnity under the Merchant Service
+									Agreement and the charging policy of the
+									Merchant, including but not limited to
+									indemnities for the imposition of fines and
+									penalties by VISA / MasterCard.
+											</li>
+											<li>
+												6.4. If any of the above chargeback limits are
+									exceeded or likely to be exceeded, the
+									Merchant shall, upon Payment Provider‘s
+									request, produce within a reasonable time a
+									remedial action plan containing actual or
+									suggested measures designed to avoid
+									exceeding the chargeback limits or adopt new
+									procedures under the instruction of the Payment
+									Provider in order to avoid future Chargebacks.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-07">
+										<h2 class="item-document__title">7. SETTLEMENT PROCEEDURE</h2>
+										<ul>
+											<li>
+												7.1. The Settlement Payment shall mean the transfer
+									of Transaction Amount (less the amounts due by
+									the Merchant to the Payment Provider in
+									accordance with the Agreement) to the
+									Merchant bank account or USDT wallet
+									indicated in the Annex A to this Agreement by
+									the Merchant.
+											</li>
+											<li>
+												7.2. The Settlement Payment to the Merchant
+									Settlement Account shall be carried out within 3
+									(three) business day following the date of
+									request to make such a transfer send by the
+									Merchant. Term of Settlement stipulated here
+									above shall be applied regardless the chosen
+									type of Settlement;
+											</li>
+											<li>
+												7.3. The Settlement Fee shall be withheld:
+												<ul>
+													<li>
+														from the amount of the Settlement payment
+											transferred to the Merchant’s Settlement
+											account (the Settlement amount);
+													</li>
+													<li>
+														per every transfer of the Settlement amount to
+											the Merchant’s Settlement account.
+													</li>
+												</ul>
+											</li>
+											<li>
+												7.4. Other Settlement fees and conditions are
+									described in Annex A to this Agreement.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-08">
+										<h2 class="item-document__title">8. LIABILITY OF THE PARTIES</h2>
+										<ul>
+											<li>
+												8.1. In carrying out any activity under this
+									Agreement, the Parties shall observe the laws of
+									Czech Republic and the Rules of the
+									International Payment Systems;
+											</li>
+											<li>
+												8.2. The Merchant shall be responsible for its
+									liabilities stipulated in the Agreement. The
+									Payment Provider has the right as its discretion
+									to ask the Merchant to fulfil its obligations in full;
+											</li>
+											<li>
+												8.3. The Payment Provider shall indemnify damages
+									to the Merchant caused because of nonexecution or improper execution of the
+									Agreement. The Merchant shall indemnify
+									damages to the Payment Provider caused
+									because of non-execution or improper
+									execution of the Agreement;
+											</li>
+											<li>
+												8.4. The Payment Provider shall not be liable for the
+									arising damages if:
+												<ul>
+													<li>
+														8.4.1. The Payment Provider has not been in informed
+											in timely manner (7 business days) about
+											changes of any requisites of the Merchant or
+											were submitted wrong requisites;
+													</li>
+													<li>
+														8.4.2. Third parties do not fulfil or fulfil its obligations
+											in improper way;
+													</li>
+												</ul>
+											</li>
+											<li>
+												8.5. The Merchant shall indemnify direct and
+									documented damages caused to the Payment
+									Provider because of any proceedings (civil,
+									criminal or administrative) started due to the
+									Merchant actions or omissions and where
+									Payment Provider is participating as
+									defendant/codefendant. Mentioned in this
+									Clause damages include: state and other fees,
+									proceedings costs, legal aid costs, costs related
+									to arriving on hearing, costs related to collecting
+									the evidences, as well as costs related to
+									hearing of the case in all court levels
+									(appealing). The Merchant shall indemnify direct
+									and documented damages caused to the
+									Payment Provider as a result of court ruling
+									stating the Payment Provider must pay
+									monetary funds the Payment Provider shall
+									deduct the Reserve Amount from the
+									Transaction Amounts upon entrance of the
+									Transaction Amounts from the International
+									Payment System.
+											</li>
+											<li>
+												8.6. Under no circumstances, will our liability for our
+									failure of performance under this Agreement
+									exceed the total fees paid to the Payment
+									Provider under this Agreement (net of Card
+									Scheme fees, third party fees, interchange,
+									assessments, and fines) for the six months prior
+									to the time the event giving rise to the liability
+									arose. Under no circumstances shall we be
+									liable to the Merchantfor any of the following
+									types of loss or damage even if, in each case,
+									the Merchanthave been advised of the
+									possibility of such loss or damage:
+												<ul>
+													<li>special, indirect or consequential loss:</li>
+													<li>pure economic loss, costs, damages or
+											charges:</li>
+													<li>loss of profits or revenue;</li>
+													<li>loss of use;</li>
+													<li>loss of opportunity, contracts, business or
+											anticipated savings;</li>
+													<li>loss of goodwill or damage to reputation;</li>
+													<li>loss or damage arising from loss, damage or
+											corruption of any data</li>
+												</ul>
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-09">
+										<h2 class="item-document__title">9. CONFIDENTIALITY OF INFORMATION</h2>
+										<ul>
+											<li>
+												9.1. Each of the Parties shall not be entitled to
+									disclose confidential information received in
+									connection to execution of the Agreement
+									without a written consent of the other Parties,
+									except the cases pointed out in Clauses 9.3-9.5;
+											</li>
+											<li>
+												9.2. Confidential information under this Agreement
+									means information relating to the commercial
+									secret of the Parties: know-how, value of
+									services, any costs, fees, fines, information on
+									the customers (including financial information);
+									data of the Card, Transactions, Transaction
+									Data, Transaction Amount and information on
+									the Cardholder User;
+											</li>
+											<li>
+												9.3. Confidential information under this Agreement
+									shall not be:
+												<ul>
+													<li>
+														9.3.1. information that becomes publicly available on
+											the date of signing the Agreement or after
+											signing it;
+													</li>
+													<li>9.3.2. information that is publicly available;</li>
+													<li>
+														9.3.3. information that was legally received by a Party
+											before signing the Agreement;
+													</li>
+												</ul>
+											</li>
+											<li>
+												9.4. Each of the Parties shall be entitled to disclose
+									confidential information without prior
+									coordination if it is requested by the state
+									institutions or supervising bodies according to
+									the laws obligatory for a certain Party. The
+									Parties shall also be entitled to pass the
+									Transaction Data to the Data Centre and the
+									International Payment Systems;
+											</li>
+											<li>
+												9.5. Payment Provider is entitled to disclose the
+									information about the Merchant to International
+									Payment Systems according the Rules and as
+									specified by International Payment Systems;
+											</li>
+											<li>
+												9.6. Each of the Parties shall be entitled to disclose
+									the fact of signing the Agreement without prior
+									coordination;
+											</li>
+											<li>
+												9.7. Notwithstanding the foregoing, it will not be a
+									breach of this Agreement for either party to
+									disclose Confidential Information of the other
+									party if required to do so under law or by order
+									of a competent law enforcement or government
+									authority.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-10">
+										<h2 class="item-document__title">10. DATA PROTECTION</h2>
+										<ul>
+											<li>
+												10.1. Each Party, when acting as data processor (as
+									defined in the EU Data Protection Directive
+									2016/680, hereinafter the “Data Processor”),
+									shall process personal data in accordance with
+									applicable data protection laws.
+											</li>
+											<li>
+												10.2. Where one party acts as the data processor (as
+									defined in the EU Data Protection Directive
+									2016/680, hereinafter the “Data Processor”) of
+									personal data which is processed by the other
+									party as the Data Controller, the Data Processor
+									shall at all times follow the Data Controller’s
+									reasonable instructions with regards to the
+									personal data processed.
+											</li>
+											<li>
+												10.3. Merchant shall at all times ensure that Merchant
+									have obtained from the Cardholder User all
+									necessary consents with regards to the
+									processing of the Cardholder User’s personal
+									data including, but not limited to, the right to
+									share relevant personal data with Hedgehog
+									Solutions, the Cardholder, Provider and any
+									other third part involved in the processing of the
+									Merchant's Transactions and the right to
+									process such personal data in jurisdictions
+									outside the European Economic Area. In any
+									event, if the Merchant proceeds, such consent
+									shall be assumed existing and any claim
+									regarding data protection, upon the Merchant's
+									failure to obtain such consent shall burden you,
+									solely.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-11">
+										<h2 class="item-document__title">11. FORCE MAJEURE</h2>
+										<ul>
+											<li>
+												11.1. Each Part shall be exempted from liability for
+									complete or partial non-execution of
+									obligations, as well as for improper execution of
+									its obligations under the Agreement if such
+									non-execution resulted from Force Majeure that
+									arose after signing the Agreement and that the
+									Party could neither foresee, nor prevent by
+									reasonable measures and that directly
+									influences the ability of the Party to execute its
+									obligations under the Agreement.
+											</li>
+											<li>
+												11.2. At the commencement and cessation of Force
+									Majeure, the Party for which it became
+									impossible to execute its obligations, shall
+									immediately but not later than 3 (three) business
+									days, inform the other Parties about it which
+									should be confirmed by the certificate issued by
+									the relevant state authority of the Party in force
+									majeure
+											</li>
+											<li>
+												11.3. If the Part for which it became impossible to
+									execute its obligations has not informed other
+									Parties on these circumstances in time
+									stipulated in Clause 11.2. it may not use Force
+									Majeure as a ground for non-fulfilment of its
+									obligations.
+											</li>
+											<li>
+												11.4. The Part, for which it became impossible to
+									execute its obligations, shall be entitled not to
+									execute only those obligations that were directly
+									influenced on by Force Majeure. The obligations
+									free from Force Majeure shall be subject to
+									execution pursuant to the Agreement.
+											</li>
+											<li>
+												11.5. The Party, for which it became impossible to
+									execute its obligations, shall take all reasonable
+									measures to eliminate Force Majeure and its
+									consequences.
+											</li>
+											<li>
+												11.6. The Party which reasoned non-execution of its
+									obligations under the Agreement with Force
+									Majeure must prove the fact of presence of
+									Force Majeure.
+											</li>
+											<li>
+												11.7. In case the circumstances of Force Majeure or
+									their consequences last for more than 20
+									(twenty) days, the Parties shall undertake to
+									cooperate with the aim to determine new
+									provisions for execution of the obligations under
+									the Agreement. Should written agreement not
+									be reached within the next 5 (five) days, any of
+									the Parties shall be entitled to unilaterally
+									terminate the Agreement having informed the
+									other Party 5 (five) days beforehand.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-12">
+										<h2 class="item-document__title">12. SUSPENSION OF SERVICE</h2>
+										<ul>
+											<li>
+												12.1. Payment Provider may at any time suspend the
+									provision of services to the Merchant:
+												<ul>
+													<li>
+														12.1.1. if any circumstances occur or are likely to
+											occur that would give the Payment Provider the
+											right to terminate or otherwise end this
+											Agreement;
+													</li>
+													<li>
+														12.1.2. the Merchant has a negative Merchant
+											Payment Account Balance on any of the
+											Merchant's Merchant Payment Accounts; or
+													</li>
+													<li>
+														12.1.3. the Merchant is in breach of this Agreement or
+											the Card Scheme Rules or E-Wallet Rules;
+													</li>
+													<li>
+														12.1.4. Any suspension of the service shall be notified
+											to the Merchantin advance or, if this is not
+											reasonably possible, as soon as possible after
+											suspending the service.
+													</li>
+												</ul>
+											</li>
+											<li>
+												12.2. If Payment Provider suspend services to the
+									Merchant, the Merchant shall be obliged to
+									continue to pay any recurring fees, minimum
+									fees and other fees that are charged on a
+									continuing basis;
+											</li>
+											<li>
+												12.3. Payment Provider shall endeavor to lift a
+									suspension as soon as the reasons for its
+									imposition cease to exist and is not likely to
+									reoccur within a time period reasonably
+									determined by the Payment Provider.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-13">
+										<h2 class="item-document__title">13. PENALTIES</h2>
+										<ul>
+											<li>
+												13.1. Payment Provider is entitled to impose relevant
+									fine on the Merchant if the Payment Provider
+									has determined the Merchant violate provisions
+									of the Agreement or Rules of the International
+									Payment Systems. The Merchant pays a fine or
+									a penalty with the prior notification and having
+									all the grounds and confirmations, such as
+									official letters from International Payment
+									System, documents and IDs of illegal
+									Transactions.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-14">
+										<h2 class="item-document__title">14. TERMINATION</h2>
+										<ul>
+											<li>
+												14.1. Subject to any agreed minimum term, Merchant
+									may terminate this Agreement at any time
+									without reason by written notice to us.
+											</li>
+											<li>
+												14.2. Subject to any agreed minimum term, the
+									Payment Provider may terminate this Agreement
+									at any time without reason by written notice to
+									the Merchant. Such termination shall be
+									effective 30 (thirty) days after Merchant has
+									receipted the termination notice
+											</li>
+											<li>
+												14.3. Regardless of any agreed minimum term, the
+									Payment may terminate this Agreement by
+									written notice to the Merchant at any time
+									immediately or with such notice period as
+									specified by the Payment Provider in the
+									termination notice:
+												<ul>
+													<li>
+														14.3.1. the Merchant becomes unable to pay the
+											Merchant's debts within the meaning of section
+											123 of the Insolvency Act 1986;
+													</li>
+													<li>
+														14.3.2. the Merchant ceases or threaten to cease to
+											carry on the whole or a substantial part of the
+											Merchant's business;
+													</li>
+													<li>
+														14.3.3. any distress or execution is levied on the
+											Merchant’s property or assets;
+													</li>
+													<li>
+														14.3.4. the Merchant makes any voluntary
+											arrangement or composition with the
+											Merchant’s creditors;
+													</li>
+													<li>
+														14.3.5. the Merchant or the Merchant’s shareholders
+											or principles pass any resolution to wind up
+											(other than for the purpose of a bona fide
+											reconstruction or amalgamation without
+											insolvency) or an order is made for the
+											Merchant's winding up;
+													</li>
+													<li>
+														14.3.6. the Merchant is the subject of a notice of
+											intention to appoint an administrator or of a
+											notice to appoint an administrator or the
+											Merchant is the subject of an administration
+											application, become subject to an
+											administration order or have an administrator
+											appointed over the Merchant;
+													</li>
+													<li>
+														14.3.7. a receiver or administrative receiver is
+											appointed over all or any of the Merchant’s
+											property or assets;
+													</li>
+													<li>
+														14.3.8. the Merchant makes an application for a debt
+											relief order or a debt relief order is made in
+											relation to the Merchant;
+													</li>
+													<li>14.3.9. the Merchant is dissolved or otherwise cease
+											to exist; or</li>
+													<li>
+														14.3.10. the equivalent of any of the events
+											described in clauses 14.3.1 to 14.3.9 occurs in
+											relation to the Merchant under the laws of any
+											jurisdiction;
+													</li>
+													<li>
+														14.3.11. if the Merchant is undergoing or
+											intend to undergo a material change of the
+											Merchant’s ownership structure; a change is
+											material if it affects the ownership structure the
+											Merchant has notified to the Payment Provider
+											in the Merchant Application or subsequent
+											information update;
+													</li>
+													<li>14.3.12. the Merchant is in material breach of
+											this Agreement;</li>
+													<li>
+														14.3.13. the Merchant is otherwise in breach of
+											this Agreement and failed to remedy such
+											breach within 10 working days of our notice to
+											the Merchant that the Merchant is in breach of
+											this Agreement;
+													</li>
+												</ul>
+											</li>
+											<li>
+												14.4. For the purpose of clause 14.3.12, but without
+									limiting the generality of its application, a
+									material breach shall be deemed to exist if:
+												<ul>
+													<li>
+														14.4.1. the Merchant is failed to provide the Payment
+											Provider with any required security;
+													</li>
+													<li>
+														14.4.2. the Merchant is in breach of any Card Scheme
+											Rules and such breach may result in the
+											imposition of a fine or penalty or may adversely
+											affect or standing with any Card Scheme;
+													</li>
+													<li>
+														14.4.3. the Merchant is in repeated breach of this
+											Agreement or any Card Scheme Rule; or the
+											Merchant is in breach of any Applicable law.
+													</li>
+												</ul>
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-15">
+										<h2 class="item-document__title">15. CHANGE OF TERMS AND CONDITIONS</h2>
+										<ul>
+											<li>
+												15.1. This Agreement is subject to change from time
+									to time. Changes may be made by mutual
+									agreement between the parties or by notice
+									from the Payment Provider to the Merchant
+									under the following procedure:
+											</li>
+											<li>
+												15.2. We shall give the Merchant notice of any
+									proposed change to this Agreement (a “Change
+									Notice“).
+											</li>
+											<li>
+												15.3. The proposed change shall come into effect
+									automatically two weeks after receipt of the
+									Change Notice unless the Merchant gives
+									written notice to Payment Provider that the
+									Merchant is object to the proposed changes in
+									which case we shall treat the Merchant’s
+									objection as a termination notice terminating
+									this Agreement on the date the changes would
+									have come into effect.
+											</li>
+											<li>
+												15.4. The Payment Provider may stipulate in a
+									Change Notice a different time period for the
+									coming into effect of any change provided.
+									Such time period cannot go beyond the time
+									period specified in the p. 15.3.
+											</li>
+											<li>
+												15.5. If no objection notice received by Payment
+									Provider within the stipulated timeframe, the
+									Merchant is deemed to have accepted the
+									change.
+											</li>
+											<li>
+												15.6. The Merchant is the right to terminate this
+									Agreement with immediate effect at any time
+									before the change becomes effective.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-16">
+										<h2 class="item-document__title">16. TAXES</h2>
+										<ul>
+											<li>
+												16.1. It is the Merchant's responsibility to determine
+									which, if any, taxes apply to any payments
+									received by the Merchantfor any Transaction
+									and to report and remit the correct tax to the
+									appropriate tax authority. We are not obliged to
+									determine whether taxes apply and are not
+									responsible to collect, report or remit any taxes
+									arising from any Transaction.
+											</li>
+											<li>
+												16.2. The provision of financial services in the
+									European Union is currently exempt from Value
+									Added Tax (“VAT”). Should VAT become
+									chargeable on any of our services, we shall be
+									entitled to charge VAT in addition to the fees for
+									these chargeable services.
+											</li>
+											<li>
+												16.3. Where our services do not constitute VAT
+									exempt services, the fees quoted in this
+									Agreement are exclusive of VAT and VAT shall
+									be charged in addition to such fees.
+											</li>
+										</ul>
+									</div>
+									<div class="document__item item-document" data-fls-watcher="navigator" id="doc-17">
+										<h2 class="item-document__title">17. MISCELLANEOUS</h2>
+										<ul>
+											<li>
+												17.1. This Agreement may be executed in two or
+									more counterparts, each of which shall be
+									deemed an original, but all of which together
+									shall constitute one and the same instrument.
+											</li>
+											<li>
+												17.2. Any dispute, controversy or claim arising out of
+									or in connection with this agreement, or the
+									existence, breach, termination or invalidity
+									thereof shall be finally settled by applicable
+									courts in the Czech Republic for the time being
+									in force, which rules are deemed to be
+									incorporated by reference in this clause. This
+									Agreement is governed by and interpreted in
+									accordance with the laws of the Czech
+									Republic.
+											</li>
+											<li>
+												17.3. The Agreement constitutes and expresses the
+									entire understanding between the Merchant and
+									the Payment Provider with respect to the
+									subject matter hereof and supersede all prior
+									and contemporaneous agreements and
+									understandings, whether express or implied,
+									oral or written.
+											</li>
+											<li>
+												17.4. Each person signing this Agreement on behalf
+									of the Merchant personally represents and
+									warrants to be duly authorised to legally bind
+									the Merchant.
+											</li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__wrapper">
+					<div class="bg-animation" data-fls-bganimation="">
+						<div id="stars"></div>
+						<div id="stars2"></div>
+						<div id="stars3"></div>
+						<div id="stars4"></div>
+					</div>
+					<div class="footer__body">
+						<div class="footer__container">
+							<div class="footer__contact">
+								<p data-i18n="t-11" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">Have any questions?</p>
+								<a href="mailto:yoyo@hedge-hog.io" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">yoyo@hedge-hog.io</a>
+								<span data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									Hedgehog Solutions Holding s.r.o.
+									<br>
+									Vašátkova 1009/22, Černý Most, 198 00 Praha 9, Czech Republic
+									<br>
+									Registration number: 176 62 605
+								</span>
+							</div>
+							<nav class="footer__nav" data-fls-dynamic=".bottom-footer__container, 768,1">
+								<ul data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+									<li>
+										<a href="./#solution" data-i18n="t-01">Solutions</a>
+									</li>
+									<li>
+										<a href="./#advantages" data-i18n="t-02">Advantages</a>
+									</li>
+									<li>
+										<a href="./#geography" data-i18n="t-03">Geography</a>
+									</li>
+									<li>
+										<a href="./#about" data-i18n="t-04">About Us</a>
+									</li>
+									<li>
+										<a href="./#contacts" data-i18n="t-05">Contacts</a>
+									</li>
+								</ul>
+							</nav>
+							<div class="footer__text" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+								<span>h</span>
+								<span>e</span>
+								<span>d</span>
+								<span>g</span>
+								<span>e</span>
+								<span>h</span>
+								<span>o</span>
+								<span>g</span>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom bottom-footer" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0.2">
+						<div class="bottom-footer__container">
+							<p data-i18n="t-08">© 2025 HEDGEHOG. All rights reserved.</p>
+							<a href="./" class="footer__logo">
+								<img src="./assets/img/logo-rose.svg" alt="Logo">
+							</a>
+							<div class="bottom-footer__right">
+								<nav>
+									<ul>
+										<li>
+											<a href="../../../document-one.html" data-i18n="t-09">AML/KYC</a>
+										</li>
+										<li>
+											<a href="../../../document-two.html" data-i18n="t-10">Terms of Service</a>
+										</li>
+									</ul>
+								</nav>
+								<ul>
+									<li>
+										<img src="./assets/img/mc.svg" alt="Image">
+									</li>
+									<li>
+										<img src="./assets/img/v.svg" alt="Image">
+									</li>
+									<li>
+										<img src="./assets/img/up.svg" alt="Image">
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
